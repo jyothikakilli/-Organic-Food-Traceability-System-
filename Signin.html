@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>FarmTrace - Sign In</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body class="center">
+
+<div class="login-box">
+  <h2>🌿FarmTrace</h2>
+  <h3>Welcome Back</h3>
+
+  <input type="email" id="email" placeholder="Email">
+  <input type="password" id="password" placeholder="Password">
+
+  <button onclick="login()">Sign In</button>
+
+  <p id="message"></p>
+
+  <hr>
+<div class="demo-login">
+        <h4>Demo Credentials:</h4>
+        <p onclick="fillLogin('admin@farmtrace.com','admin123')">
+            Admin Login
+        </p>
+        <p onclick="fillLogin('farmer@farmtrace.com','farmer123')">
+            Farmer Login
+        </p>
+        <p onclick="fillLogin('consumer@farmtrace.com','consumer123')">
+            Consumer Login
+        </p>
+    </div>
+</div>
+
+<script>
+    function fillLogin(email, password) {
+        document.getElementById("email").value = email;
+        document.getElementById("password").value = password;
+    }
+</script>
+</body>
+</html>

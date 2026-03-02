@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FarmTrace - Sign Up</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #0f2f1f, #071a12);
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .card {
+            background: #111;
+            padding: 40px;
+            border-radius: 15px;
+            width: 800px;
+            text-align: center;
+            box-shadow: 0 0 20px rgba(0,0,0,0.5);
+        }
+
+        h1 {
+            color: #22c55e;
+        }
+
+        .roles {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 30px;
+        }
+
+        .role-box {
+            background: #1b1b1b;
+            padding: 25px;
+            width: 30%;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.3s;
+            border: 1px solid #333;
+        }
+
+        .role-box:hover {
+            background: #1f3d2b;
+            transform: scale(1.05);
+            border: 1px solid #22c55e;
+        }
+
+        .role-box h3 {
+            color: #22c55e;
+        }
+
+        .signin-link {
+            margin-top: 30px;
+        }
+
+        .signin-link a {
+            color: #22c55e;
+            text-decoration: none;
+        }
+
+        .signin-link a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h1>🌿 FarmTrace</h1>
+    <h2>Create Your Account</h2>
+    <p>Select your role to get started</p>
+
+    <div class="roles">
+        <div class="role-box" onclick="selectRole('Admin')">
+            <h3>Admin</h3>
+            <p>Manage system, verify certifications, and oversee operations</p>
+        </div>
+
+        <div class="role-box" onclick="selectRole('Farmer')">
+            <h3>Farmer</h3>
+            <p>Register products, track shipments, and manage farm data</p>
+        </div>
+
+        <div class="role-box" onclick="selectRole('Consumer')">
+            <h3>Consumer</h3>
+            <p>Scan products, verify authenticity, and track food journey</p>
+        </div>
+    </div>
+
+    <div class="signin-link">
+        Already have an account? <a href="signin.html">Sign in</a>
+    </div>
+</div>
+
+</body>
+</html>

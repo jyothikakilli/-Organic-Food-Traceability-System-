@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: #0f1f17;
+            color: white;
+        }
+
+        header {
+            padding: 20px;
+            background: #111;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .cards {
+            display: flex;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .card {
+            background: #1b1b1b;
+            padding: 20px;
+            border-radius: 10px;
+            flex: 1;
+        }
+
+        .card h2 {
+            color: #22c55e;
+        }
+
+        .logout {
+            cursor: pointer;
+            color: #22c55e;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h2>🌿 FarmTrace - Admin Dashboard</h2>
+    <div class="logout" onclick="logout()">Logout</div>
+</header>
+
+<div class="cards">
+    <div class="card">
+        <h2>2,847</h2>
+        <p>Total Farmers</p>
+    </div>
+
+    <div class="card">
+        <h2>15,234</h2>
+        <p>Active Products</p>
+    </div>
+
+    <div class="card">
+        <h2>47</h2>
+        <p>Pending Certifications</p>
+    </div>
+
+    <div class="card">
+        <h2>3</h2>
+        <p>Fraud Alerts</p>
+    </div>
+</div>
+
+</body>
+</html>
