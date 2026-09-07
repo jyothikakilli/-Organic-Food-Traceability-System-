@@ -1,15 +1,17 @@
-# Organic Food Traceability System
+Organic-Food-Traceability-System-
+A full-stack web application to track organic food products from farm to consumer.
 
-Full-stack app to track organic food from farm to consumer.
-
-## Tech Stack
-- Next.js (Frontend)
-- Node.js / Express (Backend)
-- MySQL (Database)
-
-## Features
-- Add product
-- Track product by ID
-
-## Run
-Backend:
+Tech Stack
+Node.js
+Express
+MySQL
+HTML, CSS, JavaScript
+Features
+Add product details
+Track product by ID
+View supply chain transparency
+Run Project
+Install Node.js
+Run npm install
+Start server using node server.js
+Open frontend/index.html
